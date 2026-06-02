@@ -19,3 +19,7 @@ ln -sf $path/.zshrc ~/
 
 mkdir -p ~/.config/husky
 ln -sf $path/.config/husky/init.sh ~/.config/husky/init.sh
+
+mkdir -p ~/.config/git
+ln -sf $path/.config/git/config ~/.config/git/config
+ln -sf $path/.config/git/plancraft_config ~/.config/git/plancraft_config

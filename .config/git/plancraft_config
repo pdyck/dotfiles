@@ -1,0 +1,5 @@
+[user]
+	email = "philipp@plancraft.com"
+	name = "Philipp Dyck"
+    signingKey = "~/.ssh/id_ed25519.pub"
+	
