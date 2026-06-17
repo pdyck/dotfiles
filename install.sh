@@ -23,3 +23,8 @@ ln -sf $path/.config/husky/init.sh ~/.config/husky/init.sh
 mkdir -p ~/.config/git
 ln -sf $path/.config/git/config ~/.config/git/config
 ln -sf $path/.config/git/plancraft_config ~/.config/git/plancraft_config
+
+# Apply macOS preferences
+if [ "$(uname)" = "Darwin" ]; then
+  sh "$path/macos.sh"
+fi
