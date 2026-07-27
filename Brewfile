@@ -12,6 +12,7 @@ brew "nginx"
 brew "nx"
 brew "pnpm"
 brew "redis"
+brew "starship"
 brew "zsh"
 
 cask "1password"

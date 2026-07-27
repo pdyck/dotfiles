@@ -24,7 +24,10 @@ mkdir -p ~/.config/git
 ln -sf $path/.config/git/config ~/.config/git/config
 ln -sf $path/.config/git/plancraft_config ~/.config/git/plancraft_config
 
+ln -sf $path/.config/starship.toml ~/.config/starship.toml
+
 # Apply macOS preferences
 if [ "$(uname)" = "Darwin" ]; then
   sh "$path/macos.sh"
 fi
+
