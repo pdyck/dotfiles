@@ -1,3 +1,11 @@
+[settings]
+idiomatic_version_file_enable_tools = ["node"]
+
 [tools]
-node = "22"
+node = { version = "lts", corepack = true }
+
+"npm:@antfu/ni" = "latest"
+"npm:@earendil-works/pi-coding-agent" = "latest"
+
 python = "3.11"
+
