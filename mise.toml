@@ -1,5 +1,4 @@
 [settings]
-dotfiles.root = "~/.dotfiles/home"
 dotfiles.default_mode = "symlink"
 idiomatic_version_file_enable_tools = ["node"]
 npm.shell_out = true
@@ -13,12 +12,12 @@ node = { version = "lts", corepack = true }
 python = "3.11"
 
 [dotfiles]
-"~/.vimrc" = {}
-"~/.zshrc" = {}
-"~/.config/git/config" = {}
-"~/.config/git/plancraft_config" = {}
-"~/.config/husky/init.sh" = {}
-"~/.config/starship.toml" = {}
+"~/.vimrc" = { source = "home/.vimrc" }
+"~/.zshrc" = { source = "home/.zshrc" }
+"~/.config/git/config" = { source = "home/.config/git/config" }
+"~/.config/git/plancraft_config" = { source = "home/.config/git/plancraft_config" }
+"~/.config/husky/init.sh" = { source = "home/.config/husky/init.sh" }
+"~/.config/starship.toml" = { source = "home/.config/starship.toml" }
 
 [bootstrap.packages]
 "brew:awscli" = "latest"
@@ -86,3 +85,18 @@ BatteryShowPercentage = true
 
 [bootstrap.hooks.post-tools]
 run = "mise exec -- corepack enable"
+
+[tasks.doctor]
+description = "Check bootstrap and tool status"
+run = [
+  "mise doctor",
+  "mise bootstrap status",
+]
+
+[tasks.update]
+description = "Update dotfiles repo and managed packages"
+run = [
+  "git pull --ff-only",
+  "mise bootstrap packages upgrade",
+  "mise install",
+]
