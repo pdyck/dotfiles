@@ -1,19 +1,10 @@
 #!/bin/sh
+set -eu
 
-if ! [ -x "$(command -v brew)" ]; then
-  /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+if ! command -v mise >/dev/null 2>&1; then
+  curl https://mise.run | sh
+  export PATH="$HOME/.local/bin:$PATH"
 fi
 
-brew bundle
-
-if [ ! -d ~/.oh-my-zsh ]; then
-	sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
-fi
-
-path=$(pwd)
-
-# Apply macOS preferences
-if [ "$(uname)" = "Darwin" ]; then
-  sh "$path/macos.sh"
-fi
-
+mise trust
+mise bootstrap --yes
