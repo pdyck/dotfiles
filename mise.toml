@@ -18,6 +18,7 @@ python = "3.11"
 "~/.config/git/plancraft_config" = { source = "home/.config/git/plancraft_config" }
 "~/.config/husky/init.sh" = { source = "home/.config/husky/init.sh" }
 "~/.config/starship.toml" = { source = "home/.config/starship.toml" }
+"~/.pi/agent/settings.json" = { source = "home/.pi/agent/settings.json" }
 
 [bootstrap.packages]
 "brew:awscli" = "latest"
