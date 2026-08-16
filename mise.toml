@@ -19,6 +19,7 @@ python = "3.11"
 "~/.config/husky/init.sh" = { source = "home/.config/husky/init.sh" }
 "~/.config/starship.toml" = { source = "home/.config/starship.toml" }
 "~/.pi/agent/settings.json" = { source = "home/.pi/agent/settings.json" }
+"~/.agents" = { source = "home/.agents" }
 
 [bootstrap.packages]
 "brew:awscli" = "latest"
