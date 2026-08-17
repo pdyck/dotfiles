@@ -1,17 +1,8 @@
 [settings]
 dotfiles.default_mode = "symlink"
-idiomatic_version_file_enable_tools = ["node"]
-npm.shell_out = true
-
-[tools]
-node = { version = "lts", corepack = true }
-"npm:@antfu/ni" = "latest"
-"npm:@earendil-works/pi-coding-agent" = "latest"
-"npm:@anthropic-ai/claude-code" = "latest"
-"npm:sst" = "latest"
-python = "3.11"
 
 [dotfiles]
+"~/.config/mise/config.toml" = { source = "home/.config/mise/config.toml" }
 "~/.vimrc" = { source = "home/.vimrc" }
 "~/.zshrc" = { source = "home/.zshrc" }
 "~/.config/git/config" = { source = "home/.config/git/config" }
