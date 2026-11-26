@@ -17,15 +17,13 @@ curl -fsSL https://mise.run | sh
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:$PATH"
 ```
 
-Add the `export PATH=...` line to `~/.zprofile`.
-
 Clone wherever you prefer:
 
 ```sh
 git clone https://github.com/pdyck/dotfiles.git
 cd dotfiles
 mise trust
-mise bootstrap --only dotfiles
+mise bootstrap dotfiles apply
 mise bootstrap --yes
 ```
 
