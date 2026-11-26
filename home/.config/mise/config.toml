@@ -4,28 +4,30 @@ idiomatic_version_file_enable_tools = ["node"]
 npm.shell_out = true
 
 [tools]
-node = { version = "lts", corepack = true }
-"npm:@antfu/ni" = "latest"
-"npm:@earendil-works/pi-coding-agent" = "latest"
-"npm:@anthropic-ai/claude-code" = "latest"
-"npm:sst" = "latest"
+node = "lts"
 python = "3.11"
+aws-cli = "latest"
+claude-code = "latest"
+codex = "latest"
+fd = "latest"
+gh = "latest"
+jq = "latest"
+mas = "latest"
+mole = "latest"
+ni = "latest"
+pnpm = "latest"
+ripgrep = "latest"
+sst = "latest"
+starship = "latest"
+usage = "latest"
+uv = "latest"
+"npm:@earendil-works/pi-coding-agent" = "latest"
 
 [bootstrap.packages]
-"brew:awscli" = "latest"
-"brew:bash" = "latest"
-"brew:coreutils" = "latest"
-"brew:gh" = "latest"
-"brew:git" = "latest"
-"brew:jq" = "latest"
-"brew:mas" = "latest"
-"brew:mise" = "latest"
-"brew:nginx" = "latest"
-"brew:nx" = "latest"
-"brew:pnpm" = "latest"
-"brew:redis" = "latest"
-"brew:starship" = "latest"
-"brew:zsh" = "latest"
+bash = "latest"
+coreutils = "latest"
+git = "latest"
+zsh = "latest"
 # "brew-cask:1password" = "latest"
 # "brew-cask:claude" = "latest"
 # "brew-cask:cursor" = "latest"
@@ -74,6 +76,3 @@ NSAutomaticPeriodSubstitutionEnabled = false
 
 [bootstrap.macos.defaults."com.apple.controlcenter"]
 BatteryShowPercentage = true
-
-[bootstrap.hooks.post-tools]
-run = "mise exec -- corepack enable"

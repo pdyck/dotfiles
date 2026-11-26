@@ -1,0 +1,13 @@
+[settings]
+disable_tools = ["pnpm"]
+
+[tools]
+node = { version = "lts", corepack = true }
+"npm:nx" = "latest"
+
+[bootstrap.packages]
+nginx = "latest"
+redis = "latest"
+
+[bootstrap.hooks.post-tools]
+run = "mise exec -- corepack enable"
