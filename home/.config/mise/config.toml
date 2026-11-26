@@ -1,7 +1,6 @@
 # Machine setup and default development tools.
 [settings]
 idiomatic_version_file_enable_tools = ["node"]
-npm.shell_out = true
 
 [tools]
 node = "lts"
