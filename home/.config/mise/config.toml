@@ -25,6 +25,7 @@ uv = "latest"
 [bootstrap.packages]
 bash = "latest"
 coreutils = "latest"
+fish = "latest"
 git = "latest"
 zsh = "latest"
 # "brew-cask:1password" = "latest"
@@ -44,6 +45,9 @@ zsh = "latest"
 # "brew-cask:spotify" = "latest"
 # "brew-cask:tableplus" = "latest"
 # "brew-cask:whatsapp" = "latest"
+
+[bootstrap.user]
+login_shell = "/opt/homebrew/bin/fish"
 
 [bootstrap.repos]
 "~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git", ref = "master" }
