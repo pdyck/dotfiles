@@ -27,7 +27,6 @@ bash = "latest"
 coreutils = "latest"
 fish = "latest"
 git = "latest"
-zsh = "latest"
 # "brew-cask:1password" = "latest"
 # "brew-cask:claude" = "latest"
 # "brew-cask:cursor" = "latest"
@@ -48,9 +47,6 @@ zsh = "latest"
 
 [bootstrap.user]
 login_shell = "/opt/homebrew/bin/fish"
-
-[bootstrap.repos]
-"~/.oh-my-zsh" = { url = "https://github.com/ohmyzsh/ohmyzsh.git", ref = "master" }
 
 [bootstrap.settings.macos.keyboard]
 key_repeat = 2
